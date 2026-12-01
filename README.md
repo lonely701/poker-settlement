@@ -12,7 +12,7 @@ Enter the number of players, player aliases, buy-ins (including the initial buy-
 
 All session data is processed and stored locally in your browser. You can also [download the HTML file](./index.html) for offline use.
 
-<img src="assets/screenshot.png" width="60%">
+<img src="assets/screenshot.png" width="50%">
 
 ## 手牌排名 Hand Rankings
 
